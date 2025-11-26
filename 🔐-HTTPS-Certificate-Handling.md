@@ -18,8 +18,8 @@ This feature is useful when connecting to local devices or APIs that don’t use
   - Allows you to **trust a specific self‑signed certificate** without disabling validation globally.
   - Recommended for production setups where devices expose HTTPS with self‑signed certs.
 
-
-#### Example
+<br>
+⚙️ Config Example
 
 ```json
 {
