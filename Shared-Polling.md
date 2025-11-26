@@ -83,7 +83,7 @@ Air Quality Sensor with Shared Polling
 
 ## Key Points to Remember
 - All devices in a group must share the same `urlStatus`.
-- s`haredPollingId` links devices together.
+- `sharedPollingId` links devices together.
 - Only one HTTP request is made per interval, regardless of how many devices are in the group.
 - Use dot notation (`level1.level2.param`) to map nested JSON values.
 - Individual updateInterval can still be set, but the group’s `sharedPollingInterval` controls the fetch timing.
