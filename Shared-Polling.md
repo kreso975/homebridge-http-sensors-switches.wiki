@@ -10,7 +10,7 @@ This is especially useful when:
 
 <br>
 
-## 📌 Shared Polling Requirements
+## 📌 Requirements
 To ensure Shared Polling works correctly, every accessory in the group must include these **fields**:
 
 <summary>⚙️ Parameters</summary>
