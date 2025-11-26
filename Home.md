@@ -21,3 +21,25 @@ This plugin communicates with your devices using HTTP or MQTT. Currently it supp
     
 Simple Discord Webhooks available in Light Bulb, Switches and Outlets and sensors.   
 
+
+<br><br>  
+
+> [!IMPORTANT]  
+> **Homebridge v2.0 Information**
+>
+> This plugin currently supports
+> - `package.json -> engines.homebridge` value of `"^1.8.0 || ^2.0.0-beta.0"`
+> - `package.json -> devDependencies.homebridge` value of `"^2.0.0-beta.0"`
+>
+> This is to ensure that this plugin will build and run on both Homebridge v1 and v2.
+>
+
+> [!IMPORTANT]  
+> **Node v18 Information**  
+> Node.js version 18 (LTS) is scheduled to reach its end-of-life on April 30, 2025. After this date, it will no longer receive security updates or maintenance releases. If you're using Node.js 18, it's recommended to upgrade to a newer version, such as Node.js 20 or 22, to ensure continued security and stability.
+>  
+> Latest version of plugin supporting Node.js v18 is v2.2.x
+>
+> This template currently has set
+> - `package.json -> engines.node` value of `"^20.18.0 || ^22.10.0 || ^24.0.0"`
+> 
