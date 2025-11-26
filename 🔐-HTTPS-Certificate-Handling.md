@@ -19,8 +19,8 @@ This feature is useful when connecting to local devices or APIs that don’t use
   - Recommended for production setups where devices expose HTTPS with self‑signed certs.
 
 <br>
-#### ⚙️ Config Example
 
+#### ⚙️ Config Example
 ```json
 {
   "urlStatus": "https://my.local.device/status",
