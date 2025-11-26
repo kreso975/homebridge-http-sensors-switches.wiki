@@ -1,4 +1,4 @@
-## Understanding Nested JSON in Homebridge Plugins
+## Understanding Nested JSON in `homebridge-http-sensors-switches` Plugin
 When working with Homebridge `homebridge-http-sensors-switches` plugin, you’ll need to parse data from external sources such as APIs or URLs. These data sources usually return information in **JSON format**.  
 
 For novice users, JSON (JavaScript Object Notation) may look intimidating at first, especially when values are **nested** inside multiple levels. This guide explains what nested JSON is, how to read it, and how it is used in your Homebridge plugin.
