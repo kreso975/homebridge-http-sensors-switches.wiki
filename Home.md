@@ -24,22 +24,19 @@ Simple Discord Webhooks available in Light Bulb, Switches and Outlets and sensor
 
 <br><br>  
 
-> [!IMPORTANT]  
-> **Homebridge v2.0 Information**
->
-> This plugin currently supports
-> - `package.json -> engines.homebridge` value of `"^1.8.0 || ^2.0.0-beta.0"`
-> - `package.json -> devDependencies.homebridge` value of `"^2.0.0-beta.0"`
->
-> This is to ensure that this plugin will build and run on both Homebridge v1 and v2.
->
+> [!IMPORTANT]
+> **Homebridge compatibility**  
+> Runtime: `package.json -> engines.homebridge` is `"^1.8.0 || ^2.0.0"`  
+> Development: `package.json -> devDependencies.homebridge` is `"^2.5.0"`  
+> Matter is enabled only on compatible Homebridge 2.5.0+ installations.  
 
 > [!IMPORTANT]  
 > **Node v18 Information**  
-> Node.js version 18 (LTS) is scheduled to reach its end-of-life on April 30, 2025. After this date, it will no longer receive security updates or maintenance releases. If you're using Node.js 18, it's recommended to upgrade to a newer version, such as Node.js 20 or 22, to ensure continued security and stability.
->  
-> **Latest version of plugin supporting Node.js v18 is v2.2.x**
+> Latest version of plugin supporting Node.js v18 is v2.2.x  
+> **Node v20 Information**  
+> Latest version of plugin supporting Node.js v20 is v2.3.3  
 >
-> This template currently has set
-> - `package.json -> engines.node` value of `"^20.18.0 || ^22.10.0 || ^24.0.0"`
+> This template currently has set  
+> - `package.json -> engines.node` value of `"^22.12.0 || ^24.0.0 || ^26.0.0",`
 > 
+<br>
